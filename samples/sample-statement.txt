@@ -1,0 +1,7 @@
+15/07/2025 Landlord insurance £312.40
+02/09/2025 Boiler repair £240.00
+30/09/2025 Rent received £7,500.00
+05/04/2026 Mortgage interest £3,120.00
+Bank interest £356.12
+Total pay £32,000.00
+Tax deducted £3,886.00
